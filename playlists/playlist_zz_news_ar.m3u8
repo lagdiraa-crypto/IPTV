@@ -15,3 +15,19 @@ https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
 https://stream.skynewsarabia.com/hls/sna.m3u8
 #EXTINF:-1 tvg-name="RT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/500px-Russia-today-logo.svg.png" tvg-id="RTArabic.ru" tvg-chno="8" group-title="News (AR)",RT
 https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/df7D3KR.png" group-title="Maroc",Al Aoula
+http://cdnamd-hls-globecast.akamaized.net/live/ramdisk/al_aoula_inter/hls_snrt/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/MvpntzA.png" group-title="Maroc",2M
+https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/2m_maroc/hls_snrt/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/XjzK3gZ.png" group-title="Maroc",Arryadia
+https://cdn-globecast.akamaized.net/live/eds/arriadia/hls_snrt/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mrwFI2L.png" group-title="Maroc",Athaqafia
+https://cdn-globecast.akamaized.net/live/eds/arrabiaa/hls_snrt/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7GaahYh.png" group-title="Maroc",Al Maghribia
+http://cdnamd-hls-globecast.akamaized.net/live/ramdisk/al_maghribia_snrt/hls_snrt/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/un6qTGO.png" group-title="Maroc",Assadissa
+http://cdnamd-hls-globecast.akamaized.net/live/ramdisk/assadissa/hls_snrt/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.snrt.ma/sites/default/files/logo_tamazight.png" group-title="Maroc",Tamazight
+http://cdn-hls.globecast.tv/live/ramdisk/tamazight_tv8_snrt/hls_snrt/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.medi1tv.com/ar/img/footer/logo_new.png" group-title="Maroc",Medi 1 TV
+https://streaming1.medi1tv.com/live/smil:medi1ar.smil/playlist.m3u8
